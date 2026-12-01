@@ -16,7 +16,7 @@ Currently I am an undergraduate Computer Engineering student at Pune Institute o
 🌱 &nbsp;I'm currently learning **Linear Algebra, Optimization, OpenGL.**  
 👯 &nbsp;I'm looking to collaborate on **projects which allow me to apply my mathematical rigour.**  
 💬 &nbsp;Ask me about **Calculus, Linear Algebra, Python**  
-😄 &nbsp;Pronouns: **he/her**
+😄 &nbsp;Pronouns: **he/him**
 
 ### 🛠️ Tech Stack
 
